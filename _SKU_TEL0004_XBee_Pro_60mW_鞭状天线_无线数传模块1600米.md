@@ -1,0 +1,1 @@
+[xbee pro 60mW数据手册](http://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Datasheet.pdf)

@@ -1,0 +1,1 @@
+1.  重定向 [(SKU:KIT0005) Smart Home kit for Arduino](_SKU_KIT0005__Smart_Home_kit_for_Arduino "wikilink")

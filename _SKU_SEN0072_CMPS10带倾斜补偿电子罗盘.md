@@ -1,0 +1,1 @@
+[CMPS10带倾斜补偿电子罗盘使用手册](http://www.robot-electronics.co.uk/htm/cmps10doc.htm)

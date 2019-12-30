@@ -1,0 +1,1 @@
+1.  重定向 [(SKU:DFR0189) ASR Board 语音识别控制板](_SKU_DFR0189__ASR_Board_语音识别控制板 "wikilink")

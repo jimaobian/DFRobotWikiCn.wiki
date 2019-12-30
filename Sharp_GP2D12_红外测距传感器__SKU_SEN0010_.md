@@ -1,0 +1,1 @@
+[Sharp GP2D12 红外测距传感器使用手册](http://www.sharpsma.com/webfm_send/1203)

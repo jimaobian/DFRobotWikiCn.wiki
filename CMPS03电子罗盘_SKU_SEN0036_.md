@@ -1,0 +1,1 @@
+[CMPS03电子罗盘使用手册](http://www.robot-electronics.co.uk/htm/cmps3tech.htm)

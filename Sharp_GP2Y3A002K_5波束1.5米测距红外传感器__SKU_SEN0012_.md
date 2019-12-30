@@ -1,0 +1,1 @@
+[Sharp GP2Y3A002K 5波束1.5米测距红外传感器使用手册](http://sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y3a002k_e.pdf)
